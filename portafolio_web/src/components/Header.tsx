@@ -3,11 +3,37 @@ import { IoLocationOutline } from "react-icons/io5";
 import { FaWhatsapp } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
 
+const getIconColor = (name: string): string => {
+    switch (name) {
+        case 'GitHub':
+            return '#333';
+        case 'LinkedIn':
+            return '#0077B5';
+        case 'Instagram':
+            return '#E1306C';
+        default:
+            return '#666';
+    }
+};
+
+const getWhatsAppLink = (phone: string): string => {
+
+    if(!phone) return "htpps//wa.me/"
+
+    const cleanNumber = phone 
+        .replace(/\s+/g, '')
+        .replace(/[^\d+]/g, '');
+
+    const message = encodeURIComponent('Hola me interesa contactarte para un proyecto');
+    return `https://wa.me/${cleanNumber}?text=${message}`;
+};
+
 export const Header = ({ personalInfo }: { personalInfo: any }) => {
     const { 
         photoSrc,
         name, 
         contactEmail,
+        phone, 
         location,
         occupation,
         overview,
@@ -26,7 +52,6 @@ export const Header = ({ personalInfo }: { personalInfo: any }) => {
     };
 
     return (
-        /* Contenedor general que centra todo y limita el ancho máximo en pantallas grandes */
         <div className="w-full max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
             <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6 sm:gap-10 bg-white p-6 sm:p-8 rounded-2xl shadow-sm border border-gray-100">
                 
@@ -83,6 +108,9 @@ export const Header = ({ personalInfo }: { personalInfo: any }) => {
                                 aria-label={link.name}
                                 title={link.name}
                                 className="text-gray-600 hover:text-black transition-colors"
+                                style={{
+                                    color: getIconColor(link.name)
+                                }}
                             >
                                 {link.icon}
                             </a>
@@ -91,7 +119,7 @@ export const Header = ({ personalInfo }: { personalInfo: any }) => {
 
                     <div className="flex flex-wrap items-center justify-center sm:justify-start gap-3 mt-4">
                         <a 
-                            href="https://whatsapp.com" 
+                            href={getWhatsAppLink(phone)} 
                             className="bg-black text-white rounded-xl flex gap-2 items-center justify-center px-5 py-2.5 font-semibold text-sm hover:bg-gray-800 transition-colors shadow-sm"
                             target="_blank"
                             rel="noopener noreferrer"

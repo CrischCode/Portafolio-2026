@@ -1,5 +1,6 @@
 import {
 	FaGithub,
+	FaInstagram,
 	FaLinkedin,
 	FaRegBookmark,
 	FaRegUser,
@@ -30,9 +31,9 @@ export const personalInfo = {
 		},
 		{
 			id: 3,
-			name: 'Twitter',
+			name: 'Instagram',
 			url: '',
-			icon: <FaXTwitter size={26} />,
+			icon: <FaInstagram size={26} />,
 		},
 	],
 	contactEmail: 'cristianchamo0606@gmail.com',
