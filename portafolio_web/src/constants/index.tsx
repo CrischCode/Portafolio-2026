@@ -9,12 +9,12 @@ import { IoGridOutline } from 'react-icons/io5';
 import type { Project } from '../types';
 
 export const personalInfo = {
-	name: 'Kintarō Ōe',
-	age: 25,
-	location: 'Tokio, Japón',
-	occupation: 'Full-Stack Developer & Traveling Tech Enthusiast',
+	name: 'Cristian Chamo',
+	age: 21,
+	location: 'Sansare, El Progreso, Guatemala',
+	occupation: 'Estudiante de Ingeniería en Sistemas y Desarrollador Full-Stack',
 	overview:
-		'A mis 25 años deje atrás la universidad para aprender de la vida en la práctica! Hoy, tras recorrer Japón de norte a sur, domino tecnologías front-end y back-end, y sigo buscando proyectos que me reten.',
+		'Soy un estudiante de Ingeniería de Sistemas, cursando el octavo semestre y el cuarto año de mi carrera.Durante mis estudios he desarrollado una sólida base en áreas clave como programación, bases de datos, diseño web, entre otras. He trabajado en proyectos individuales y en equipo que me han permitido aplicar estos conocimientos de manera efectiva y resolver problemas complejo Me interesa seguir aprendiendo y seguir mejorando mis habilidades en desarrollo. Estoy explorando tecnologías clave y lenguajes como C#, TypeScritp, SQL, Java, etc. Y frameworks populares como .NET, Spring Boot, React, etc.',
 	socialLinks: [
 		{
 			id: 1,
@@ -35,13 +35,13 @@ export const personalInfo = {
 			icon: <FaXTwitter size={26} />,
 		},
 	],
-	contactEmail: 'kintaro@gmail.com',
-	phoneNumber: '+81 90-1234-5678',
-	photoSrc: '/foto.png',
+	contactEmail: 'cristianchamo0606@gmail.com',
+	phoneNumber: '+502 5014-8850',
+	photoSrc: '/yo.jpg',
 };
 
 export const tabs = [
-	{
+	{ 
 		id: 1,
 		name: 'Proyectos',
 		icon: IoGridOutline,
