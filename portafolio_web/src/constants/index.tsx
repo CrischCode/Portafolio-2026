@@ -5,7 +5,7 @@ import {
 	FaRegBookmark,
 	FaRegUser,
 } from 'react-icons/fa';
-import { FaXTwitter } from 'react-icons/fa6';
+//import { FaXTwitter } from 'react-icons/fa6';
 import { IoGridOutline } from 'react-icons/io5';
 import type { Project } from '../types';
 
