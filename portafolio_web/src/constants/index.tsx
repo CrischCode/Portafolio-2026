@@ -62,20 +62,19 @@ export const tabs = [
 export const projects: Project[] = [
 	{
 		id: 1,
-		name: 'QuickOS',
+		name: 'Portafolio Personal',
 		description:
-			'Un sistema operativo minimalista inspirado en el episodio OVA donde Kintarō rehace toda la plataforma: interfaz modular, lanzador de apps y accesos rápidos, diseñado para ser intuitivo incluso para novatos.',
+			'Mi sitio web personal donde muestro mis proyectos, habilidades y enlaces a redes profesionales.',
 		technologies: [
-			'Rust',
-			'WebAssembly',
-			'Electron',
 			'React',
-			'Tailwind CSS',
-			'GraphQL',
+			'TypeScript',
+			'HTML',
+			'CSS',
+			'JS'
 		],
 		projectUrl: '',
 		githubUrl: '',
-		imageSrc: '/project_1.png',
+		imageSrc: '/portafolio.png',
 	},
 	{
 		id: 2,
@@ -96,31 +95,36 @@ export const projects: Project[] = [
 	},
 	{
 		id: 3,
-		name: 'TaskForge',
+		name: 'E-Commerce KC-Smart',
 		description:
-			'App de gestión de tareas con gamificación: cada “misión” se desbloquea cuando completas retos de código; rinde homenaje al estilo de entrenamiento de Kintarō con chalecos de peso.',
+			'Proyecto universitario realizado por cuatro estudiantes de Ingeniería en Sistemas. Se trata de un E-Commerce y manejo de inventarios usando roles y autentificacio para una bodega usando una API RESTful.',
 		technologies: [
-			'Flutter',
-			'Firebase (Firestore, Auth)',
-			'GitHub Actions',
-			'Node.js',
-			'NestJS',
+			'C#',
+			'.NET',
+			'BLAZOR',
+			'JS',
+			'DOCKER',
+			'MySQL',
+			'Kafka',
+			'Firebase (Firestore, Auth)'
 		],
 		projectUrl: '',
 		githubUrl: '',
-		imageSrc: '/project_3.jpeg',
+		imageSrc: '/',
 	},
 	{
 		id: 4,
-		name: 'Pictogram Adventure',
+		name: 'ARSAN-F',
 		description:
-			'Juego educativo que combina rutas de aprendizaje basadas en pictogramas (inspirado en Arasaac) con una narrativa de viaje por Japón, como las andanzas de Kintarō.',
+			'ARSAN-F es un sistema web desarrollado como proyecto universitario para administrar residenciales. Utiliza SQL Server para manejar la base de datos, con procedimientos almacenados (SP) para las operaciones principales. Está construido con .NET con arquitectura MVC, usando vistas .chtml, lo que permite una interfaz web organizada y funcional.',
 		technologies: [
-			'Unity',
 			'C#',
-			'REST API (Arasaac)',
-			'PlayFab',
-			'GSAP',
+			'.NET',
+			'SQL Server',
+			'BLAZOR',
+			'JS',
+			'HTML',
+			'CSS'
 		],
 		projectUrl: '',
 		githubUrl: '',
@@ -128,16 +132,13 @@ export const projects: Project[] = [
 	},
 	{
 		id: 5,
-		name: 'AnimeSearch Pro',
+		name: '',
 		description:
-			'Motor de búsqueda avanzada de OVAs y series clásicas con IA para recomendaciones personalizadas; incluye un “modo Golden Boy” que muestra curiosidades del manga.',
+			'Brain Box es una aplicación web sencilla y moderna para crear, editar y eliminar notas rápidamente. Las notas se guardan localmente en el navegador, permitiendo mantener ideas y recordatorios organizados sin necesidad de registro ni conexión a internet.',
 		technologies: [
-			'Python',
-			'FastAPI',
-			'Elasticsearch',
-			'Vue.js',
-			'Tailwind CSS',
-			'OpenAI API',
+			'HTML',
+			'CSS',
+			'JS'
 		],
 		projectUrl: '',
 		githubUrl: '',
