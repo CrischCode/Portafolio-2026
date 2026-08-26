@@ -29,7 +29,7 @@ const getWhatsAppLink = (phone: string): string => {
 };
 
 export const Header = ({ personalInfo }: { personalInfo: any }) => {
-    const { 
+const { 
         photoSrc,
         name, 
         contactEmail,
@@ -99,7 +99,7 @@ export const Header = ({ personalInfo }: { personalInfo: any }) => {
                     </div>
 
                     <div className="flex items-center justify-center sm:justify-start gap-5 mt-2">
-                        {socialLinks.map((link: any) => (
+                        {socialLinks.map((link: { id: string; name: string; icon: React.ReactNode }) => (
                             <a 
                                 href={link.id}
                                 key={link.id} 
