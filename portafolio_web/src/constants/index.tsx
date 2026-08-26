@@ -166,30 +166,40 @@ export const projects: Project[] = [
 export const experience = [
 	{
 		id: 1,
-		position: 'Lead Front-End Developer',
-		timeRange: 'Ene 2023 – Jun 2025',
-		companyName: 'SpringTech Inc.',
-		companyLocation: 'Tokio, Japón',
+		position: 'Tecnico Electricista domiciliar',
+		timeRange: 'Mayo 2026 – Actualidad',
+		companyName: 'Independiente',
+		companyLocation: 'Sansare, El Progreso, Guatemala',
 		description:
-			'Lideré la migración de un monolito React a micro-frontends con Module Federation; mejoré accesibilidad (WCAG 2.1) y performance (Lighthouse > 90).',
+			'Colocar cableado, tomacorrientes, interruptores, lámparas y tableros de distribución.',
 		technologiesUsed: [
-			'React',
-			'Webpack Module Federation',
-			'Storybook',
-			'Lighthouse',
 		],
 	},
 	{
 		id: 2,
 		position: 'Full-Stack Freelance',
-		timeRange: 'Jul 2020 – Dic 2022',
+		timeRange: 'Junio 2026 – Actualidad',
 		companyName: 'Varios clientes startup',
 		companyLocation: 'Remoto',
 		description:
-			'Entregué más de 15 proyectos: e-commerce, dashboards y APIs REST/GraphQL; monté pipelines CI/CD en AWS y DigitalOcean.',
-		technologiesUsed: ['Node.js', 'NestJS', 'AWS', 'GitHub Actions'],
+			'Entregué 5 proyectos: e-commerce, dashboards y Landing Page',
+		technologiesUsed: [
+			'C#', 
+			'.NET', 
+			'REACT',
+			'JavaScripy',
+			'HTML',
+			'CSS',
+			'TypeScript',
+			'SQL', 
+			'API Rest',
+			'PostgresSQL',
+			'SQL Server',
+			'Docker',
+			'GitHub'
+		],
 	},
-	{
+	/* {
 		id: 3,
 		position: 'Instructor React & GSAP',
 		timeRange: '2018 – 2020',
@@ -198,7 +208,7 @@ export const experience = [
 		description:
 			'Diseñé y dicté cursos de animaciones avanzadas con GSAP en React, usando miniaturas al estilo Golden Boy con chalecos de aprendizaje.',
 		technologiesUsed: ['React', 'GSAP', 'Tailwind CSS', 'Figma'],
-	},
+	}, */
 ];
 
 export const skills = [

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Header, Navigation } from "./components";
+import { GridExperince, Header, Navigation } from "./components";
 import { personalInfo, tabs } from "./constants"; 
 import { GridProjects } from "./components/GridProjects";
 import { ModalProject } from "./components/ModalProject";
@@ -20,6 +20,7 @@ function App() {
         />
         <GridProjects setSelectedProject={setSelectedProject} />
       </main>
+      <GridExperince/>
 
       {selectedProject && (
         <ModalProject 
