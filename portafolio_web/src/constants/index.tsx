@@ -72,8 +72,8 @@ export const projects: Project[] = [
 			'CSS',
 			'JS'
 		],
-		projectUrl: '',
-		githubUrl: '',
+		projectUrl: 'https://mi-portafolio-12.netlify.app/',
+		githubUrl: 'https://github.com/CrischCode/portafolio-personal',
 		imageSrc: '/portafolio.png',
 	},
 	{

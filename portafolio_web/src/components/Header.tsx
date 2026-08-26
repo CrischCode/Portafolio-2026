@@ -74,11 +74,11 @@ const {
 
                     <div className="flex justify-center sm:justify-start gap-6 sm:gap-10 items-center my-2">
                         <div className="flex flex-col items-center sm:items-start">
-                            <span className="font-bold text-xl sm:text-2xl text-gray-900">15</span>
+                            <span className="font-bold text-xl sm:text-2xl text-gray-900">10</span>
                             <span className="text-gray-500 text-xs sm:text-sm">Proyectos</span>
                         </div>
                         <div className="flex flex-col items-center sm:items-start">
-                            <span className="font-bold text-xl sm:text-2xl text-gray-900">3+</span>
+                            <span className="font-bold text-xl sm:text-2xl text-gray-900">2+</span>
                             <span className="text-gray-500 text-xs sm:text-sm">Años Exp.</span>
                         </div>
                         <div className="flex flex-col items-center sm:items-start">
@@ -87,7 +87,7 @@ const {
                         </div>
                     </div>
 
-                    <p className="text-balance text-gray-600 text-sm sm:text-base leading-relaxed">
+                    <p className="text-justify text-gray-600 text-sm sm:text-base leading-relaxed">
                         {overview}
                     </p>
 
