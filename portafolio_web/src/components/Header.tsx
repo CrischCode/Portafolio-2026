@@ -2,6 +2,7 @@ import { useState } from "react";
 import { IoLocationOutline } from "react-icons/io5";
 import { FaWhatsapp } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
+import { HiOutlineDownload } from "react-icons/hi";
 
 const getIconColor = (name: string): string => {
     switch (name) {
@@ -137,7 +138,17 @@ const {
                             onClick={handleContactClick}
                         >
                             <MdEmail size={20}/>
-                        </button>
+                        </button>    
+                        <a
+                            href="/cv.pdf"
+                            download="CV_Christian_Chamo.pdf"
+                            className="bg-gray-100 hover:bg-gray-200 text-gray-800 border border-gray-300 rounded-xl flex gap-2 items-center justify-center px-4 py-2.5 font-semibold text-sm transition-colors shadow-sm"
+                            aria-label="Descargar Currículum"
+                            title="Descargar Currículum"
+                            >
+                                <span>CV</span>
+                                <HiOutlineDownload size={18}/>
+                        </a>
                     </div>
                 </div>
             </div>
