@@ -1,40 +1,44 @@
-import type { Project } from '../types';
-import { projects } from '../constants';
+import type React from "react";
 
-interface Props {
-    setSelectedProject: (project: Project | null) => void;
-}
+const techClasses: { [key: string]: string } = {
+  React: "devicon-react-original colored",
+  TypeScript: "devicon-typescript-plain colored",
+  HTML: "devicon-html5-plain colored",
+  CSS: "devicon-css3-plain colored",
+  JS: "devicon-javascript-plain colored",
+  "C#": "devicon-csharp-plain colored",
+  ".NET": "devicon-dotnetcore-plain colored",
+  BLAZOR: "devicon-blazor-plain colored",
+  Docker: "devicon-docker-plain colored",
+  MySQL: "devicon-mysql-plain colored",
+  Kafka: "devicon-apachekafka-plain colored",
+  Firebase: "devicon-firebase-plain colored",
+};
 
-export const GridProjects = ({ setSelectedProject }: Props) => {
-    return (
-        <section className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
-            {projects.map(project => (
-                <div 
-                    className="flex flex-col gap-2 cursor-pointer relative group overflow-hidden rounded-xl shadow-sm bg-white p-4 border border-gray-100"
-                    onClick={() => setSelectedProject(project)}
-                    key={project.id}
-                >
-                    <div className="relative overflow-hidden rounded-lg">
-                        <div className="flex items-center justify-center inset-0 absolute transition-all duration-300 group-hover:bg-black/60 z-10">
-                            <p className="text-balance text-center text-white text-xl font-bold hidden group-hover:block">
-                                {project.name}
-                            </p>
-                        </div>
-                        <img 
-                            src={project.imageSrc} 
-                            alt={project.name}
-                            className="object-cover w-full h-48 md:h-60 transition-transform duration-300 group-hover:scale-105" 
-                        />
-                    </div>
-                    <div className="flex flex-col flex-grow justify-between mt-2">
-                        <div>
-                            <h3 className="font-bold text-lg text-gray-800">{project.name}</h3>
-                            <p className="text-sm text-gray-600 line-clamp-2 mt-1">{project.description}</p>
-                        </div>
-                        <ProjectTechnologies technologies={project.technologies} />
-                    </div>
-                </div>
-            ))}
-        </section>
-    );
+export const ProjectTechnologies: React.FC<{ technologies: string[] }> = ({ technologies }) => {
+  return (
+    <div className="flex flex-wrap gap-2 items-center mt-3">
+      {technologies.map((tech) => {
+        const matchedKey = Object.keys(techClasses).find(
+          (key) => key.toLowerCase() === tech.toLowerCase()
+        );
+        const iconClass = matchedKey ? techClasses[matchedKey] : null;
+
+        return (
+          <div 
+            key={tech} 
+            className="flex items-center gap-1.5 bg-gray-100 px-3 py-1 rounded-full text-xs font-medium border border-gray-200"
+            title={tech}
+          >
+            {iconClass ? (
+              <i className={`${iconClass} text-base`} />
+            ) : (
+              <span className="w-2 h-2 rounded-full bg-gray-400"></span>
+            )}
+            <span className="text-gray-700">{tech}</span>
+          </div>
+        );
+      })}
+    </div>
+  );
 };
