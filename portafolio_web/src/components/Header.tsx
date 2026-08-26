@@ -121,7 +121,7 @@ const {
                     <div className="flex flex-wrap items-center justify-center sm:justify-start gap-3 mt-4">
                         <a 
                             href={getWhatsAppLink(phone)} 
-                            className="bg-black text-white rounded-xl flex gap-2 items-center justify-center px-5 py-2.5 font-semibold text-sm hover:bg-gray-800 transition-colors shadow-sm"
+                            className="bg-[#25D366] hover:bg-[#20ba5a] text-white rounded-xl flex gap-2 items-center justify-center px-5 py-2.5 font-semibold text-sm hover:bg-gray-800 transition-colors shadow-sm"
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label="Contactar por Whatsapp"
@@ -140,9 +140,9 @@ const {
                             <MdEmail size={20}/>
                         </button>    
                         <a
-                            href="/cv.pdf"
-                            download="CV_Christian_Chamo.pdf"
-                            className="bg-gray-100 hover:bg-gray-200 text-gray-800 border border-gray-300 rounded-xl flex gap-2 items-center justify-center px-4 py-2.5 font-semibold text-sm transition-colors shadow-sm"
+                            href="/Mi_CV.pdf"
+                            download="CV_Cristian_Chamo.pdf"
+                            className="bg-white-100 hover:bg-gray-200 text-gray-800 border border-gray-300 rounded-xl flex gap-2 items-center justify-center px-4 py-2.5 font-semibold text-sm transition-colors shadow-sm"
                             aria-label="Descargar Currículum"
                             title="Descargar Currículum"
                             >
