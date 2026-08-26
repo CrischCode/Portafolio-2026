@@ -4,6 +4,7 @@ import { personalInfo, tabs } from "./constants";
 import { GridProjects } from "./components/GridProjects";
 import { ModalProject } from "./components/ModalProject";
 import type { Project } from "./types";
+import { GridSkills } from "./components/GridSkills";
 
 function App() {
   const [tabActiveIndex, setTabActiveIndex] = useState<number>(1);
@@ -18,14 +19,16 @@ function App() {
           tabActiveIndex={tabActiveIndex}
           setTabActiveIndex={setTabActiveIndex}
         />
-        <GridProjects setSelectedProject={setSelectedProject} />
       </main>
-      <GridExperince/>
+      {tabActiveIndex === 1 &&(
+        <GridProjects setSelectedProject={setSelectedProject} />
+      )}
+      {tabActiveIndex === 2 && <GridExperince/>}
+      {tabActiveIndex === 3 && <GridSkills/>}
 
       {selectedProject && (
         <ModalProject 
           project={selectedProject}
-          setSelectedProject={setSelectedProject} 
           onClose={() => setSelectedProject(null)}
         />
       )}
