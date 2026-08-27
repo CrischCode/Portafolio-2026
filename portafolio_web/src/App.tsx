@@ -5,6 +5,7 @@ import { GridProjects } from "./components/GridProjects";
 import { ModalProject } from "./components/ModalProject";
 import type { Project } from "./types";
 import { GridSkills } from "./components/GridSkills";
+import { Footer } from "./components/Footer";
 
 function App() {
   const [tabActiveIndex, setTabActiveIndex] = useState<number>(1);
@@ -32,6 +33,7 @@ function App() {
           onClose={() => setSelectedProject(null)}
         />
       )}
+      <Footer />
     </div>
   );
 }
