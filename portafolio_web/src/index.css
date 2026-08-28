@@ -1,2 +1,18 @@
 @import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
 @import 'tailwindcss';
+
+@font-face {
+    font-family: "Minecraft";
+    src: url("https://fontsforyou.com/fonts/m/Minecraft.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@theme {
+    /* Esto hace que Tailwind reconozca la fuente como font-minecraft */
+    --font-minecraft: "Minecraft", sans-serif;
+    
+    /* Opcional: Si quieres que Nunito Sans sea tu fuente predeterminada (sans) para todo el sitio */
+    /* --font-sans: "Nunito Sans", sans-serif; */
+}
