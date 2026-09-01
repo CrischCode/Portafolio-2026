@@ -5,36 +5,42 @@ import {
 	FaRegBookmark,
 	FaRegUser,
 } from 'react-icons/fa';
-//import { FaXTwitter } from 'react-icons/fa6';
+
 import { IoGridOutline } from 'react-icons/io5';
 import type { Project } from '../types';
 
 export const personalInfo = {
-	name: 'Cristian Chamo',
+	name: 'Cristian Eduardo Chamo Morales',
 	age: 21,
 	location: 'Sansare, El Progreso, Guatemala',
 	occupation: 'Estudiante de Ingeniería en Sistemas y Desarrollador Full-Stack',
 	overview:
-		'Soy un estudiante de Ingeniería de Sistemas, cursando el octavo semestre y el cuarto año de mi carrera.Durante mis estudios he desarrollado una sólida base en áreas clave como programación, bases de datos, diseño web, entre otras. He trabajado en proyectos individuales y en equipo que me han permitido aplicar estos conocimientos de manera efectiva y resolver problemas complejo Me interesa seguir aprendiendo y seguir mejorando mis habilidades en desarrollo. Estoy explorando tecnologías clave y lenguajes como C#, TypeScritp, SQL, Java, etc. Y frameworks populares como .NET, Spring Boot, React, etc.',
+		'Soy un estudiante de Ingeniería de Sistemas, cursando el octavo semestre y el cuarto año de mi carrera. Durante mis estudios he desarrollado una sólida base en áreas clave como programación, bases de datos, diseño web, entre otras. He trabajado en proyectos individuales y en equipo que me han permitido aplicar estos conocimientos de manera efectiva y resolver problemas complejo Me interesa seguir aprendiendo y seguir mejorando mis habilidades en desarrollo. Estoy explorando tecnologías clave y lenguajes como C#, TypeScritp, SQL, Java, etc. Y frameworks populares como .NET, Spring Boot, React, etc.',
 	socialLinks: [
 		{
 			id: 1,
-			name: 'GitHub',
-			url: '',
+			name: 'GitHub Universitario',
+			url: 'https://github.com/cchamom',
 			icon: <FaGithub size={26} />,
 		},
 		{
 			id: 2,
 			name: 'LinkedIn',
-			url: '',
+			url: 'https://www.linkedin.com/in/cristian-chamo-0403a9376?utm_source=share_via&utm_content=profile&utm_medium=member_ios',
 			icon: <FaLinkedin size={26} />,
 		},
 		{
 			id: 3,
 			name: 'Instagram',
-			url: '',
+			url: 'https://www.instagram.com/c_chamo.m?igsi=MTlkd2J5MG9kdTg0bw%3D%3D&utm_source=qr',
 			icon: <FaInstagram size={26} />,
 		},
+		{
+			id: 4,
+			name: 'GitHub Personal',
+			url: 'https://github.com/CrischCode?tab=overview&from=2026-08-01&to=2026-08-31',
+			icon: <FaGithub size={26} />,
+		}
 	],
 	contactEmail: 'cristianchamo0606@gmail.com',
 	phoneNumber: '+5025014-8850',
@@ -78,20 +84,23 @@ export const projects: Project[] = [
 	},
 	{
 		id: 2,
-		name: 'TutorAI',
+		name: 'HidenValley',
 		description:
-			'Plataforma de tutoría inteligente que analiza el código del alumno en tiempo real y sugiere correcciones; nace de la habilidad de Kintarō para aprender ultra rápido y enseñar a otros.',
+			'Sistema de reservacion de cabañas diseñado para un turicentro. Fue un proyecto universitario desarrollado por un grupo de alumnos para este turucentro por parte de un curso universitario. Diseñado usando una arquitectura basada en capas y microservicios',
 		technologies: [
-			'Next.js',
-			'TensorFlow.js',
-			'Socket.IO',
-			'TypeScript',
-			'Supabase',
+			'C#',
+			'.NET',
+			'PostgreSQL',
+			'BLAZOR',
+			'JS',
+			'HTML',
+			'CSS',
 			'Docker',
+			'API RESTFUL'
 		],
 		projectUrl: '',
-		githubUrl: '',
-		imageSrc: '/project_2.png',
+		githubUrl: 'https://github.com/lcarranzag2-ui/ProyectoAnalisisdeSistemas',
+		imageSrc: '/HiddenValley.png',
 	},
 	{
 		id: 3,
@@ -109,8 +118,8 @@ export const projects: Project[] = [
 			'Firebase (Firestore, Auth)'
 		],
 		projectUrl: '',
-		githubUrl: '',
-		imageSrc: '/',
+		githubUrl: 'https://github.com/keilylopez22/ProyectoFinalPrograIII',
+		imageSrc: '/kcmart.jpg',
 	},
 	{
 		id: 4,
@@ -127,10 +136,10 @@ export const projects: Project[] = [
 			'CSS'
 		],
 		projectUrl: '',
-		githubUrl: '',
-		imageSrc: '/project_4.jpeg',
+		githubUrl: 'https://github.com/keilylopez22/Proyecto-Base-de-datos',
+		imageSrc: '/ASAN-F.jpg',
 	},
-	{
+	/* {
 		id: 5,
 		name: '',
 		description:
@@ -143,23 +152,20 @@ export const projects: Project[] = [
 		projectUrl: '',
 		githubUrl: '',
 		imageSrc: '/project_5.png',
-	},
+	}, */
 	{
-		id: 6,
-		name: 'MapMyJourney',
+		id: 5,
+		name: 'Brain Box',
 		description:
-			'Webapp de mapas interactivos donde registras tus viajes (al estilo de Kintarō en bicicleta) y generas un diario de código y fotos con IA para resúmenes automáticos.',
+			'Brain Box es una aplicación web sencilla y moderna para crear, editar y eliminar notas rápidamente. Las notas se guardan localmente en el navegador, permitiendo mantener ideas y recordatorios organizados sin necesidad de registro ni conexión ainternet.',
 		technologies: [
-			'Gatsby',
-			'Mapbox GL',
-			'Contentful',
-			'Cloudinary',
-			'Node.js',
-			'AWS Lambda',
+			'HTML',
+			'CSS',
+			'JS'
 		],
-		projectUrl: '',
-		githubUrl: '',
-		imageSrc: '/project_6.jpeg',
+		projectUrl: 'https://brain-box-app.netlify.app/',
+		githubUrl: 'https://github.com/CrischCode/Brain-Box',
+		imageSrc: '/BranBox.jpeg',
 	},
 ];
 

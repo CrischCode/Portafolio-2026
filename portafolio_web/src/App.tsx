@@ -6,14 +6,16 @@ import { ModalProject } from "./components/ModalProject";
 import type { Project } from "./types";
 import { GridSkills } from "./components/GridSkills";
 import { Footer } from "./components/Footer";
+import { SpaceBackground } from "./components/SpaceBackground";
 
 function App() {
   const [tabActiveIndex, setTabActiveIndex] = useState<number>(1);
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   
   return (
-    <div className="bg-slate-50 min-h-screen relative"> 
+    <div className="min-h-screen relative"> 
       <main className="container mx-auto py-10 px-4">
+        <SpaceBackground />
         <Header personalInfo={personalInfo} />
         <Navigation
           tabs={tabs}
