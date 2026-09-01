@@ -8,6 +8,7 @@ import {
 
 import { IoGridOutline } from 'react-icons/io5';
 import type { Project } from '../types';
+import { FaGraduationCap } from 'react-icons/fa';
 
 export const personalInfo = {
 	name: 'Cristian Eduardo Chamo Morales',
@@ -63,6 +64,11 @@ export const tabs = [
 		name: 'Habilidades',
 		icon: FaRegUser,
 	},
+	{
+		id: 4,
+		name: 'Eduacion',
+		icon: FaGraduationCap,
+	}
 ];
 
 export const projects: Project[] = [
@@ -181,7 +187,7 @@ export const experience = [
 		technologiesUsed: [
 		],
 	},
-	{
+/* 	{
 		id: 2,
 		position: 'Full-Stack Freelance',
 		timeRange: 'Junio 2026 – Actualidad',
@@ -205,7 +211,7 @@ export const experience = [
 			'GitHub'
 		],
 	},
-	/* {
+ */	/* {
 		id: 3,
 		position: 'Instructor React & GSAP',
 		timeRange: '2018 – 2020',
@@ -215,6 +221,30 @@ export const experience = [
 			'Diseñé y dicté cursos de animaciones avanzadas con GSAP en React, usando miniaturas al estilo Golden Boy con chalecos de aprendizaje.',
 		technologiesUsed: ['React', 'GSAP', 'Tailwind CSS', 'Figma'],
 	}, */
+];
+
+export const education = [
+    {
+        id: 1,
+        period: '2021 – 2022',
+        degree: 'Bachillerato en Ciencias y Letras con orientación en Computacion',
+        institution: 'Colegio Liceo Sansare, Sansare, El Progreso, Guatemala',
+        description: 'Formación académica en ciencias y letras con un enfoque en computación, mantenimiento de computadoras y conceptos de redes basicas',
+    },
+	{
+		id: 2,
+		period: '2023 – Actualidad (Cursando 8.° semestre)',
+        degree: 'Ingeniería en Sistemas de Información y Ciencias de la Computación',
+        institution: 'Universidad Mariano Gálvez de Guatemala',
+        description: 'Formación enfocada en el desarrollo de software, arquitectura de sistemas, bases de datos avanzadas, redes y gestión de proyectos tecnológicos.',
+	},
+	{
+		id: 3,
+		period: '2026',
+        degree: 'Fundamentos de Redes y Seguridad Informática',
+        institution: 'INTECAP, Guatemala y Cisco Networking Academy',
+        description: 'Curso especializado en fundamentos de redes y seguridad informática, abarcando conceptos de protocolos, configuración de dispositivos de red y medidas de protección contra amenazas cibernéticas.',
+	}
 ];
 
 export const skills = [
