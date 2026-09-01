@@ -15,7 +15,7 @@ export const GridProjects = ({ setSelectedProject }: Props) => {
                     key={project.id}
                 >
                     <div className="flex items-center justify-center inset-0 absolute transition-all duration-300 group-hover:bg-black/60 z-10">
-                        <p className="text-balance text-center text-white text-xl font-bold hidden group-hover:block"> 
+                        <p className="justify-text text-white text-xl font-bold hidden group-hover:block"> 
                             {project.name}
                         </p>
                     </div>

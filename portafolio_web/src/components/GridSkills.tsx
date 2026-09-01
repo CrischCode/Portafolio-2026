@@ -1,7 +1,6 @@
 import { skills } from "../constants";
 
 export const GridSkills = () => {
-    // Definimos las categorías y los contextos que pertenecen a cada una
     const categories = [
         {
             title: "Lenguajes",
@@ -20,7 +19,6 @@ export const GridSkills = () => {
     return (
         <div className="max-w-6xl mx-auto px-4 py-8 flex flex-col items-center space-y-12">
             {categories.map((category, catIndex) => {
-                // Filtramos las skills que corresponden a esta categoría
                 const filteredSkills = skills.filter(skill => 
                     category.contexts.includes(skill.context)
                 );
@@ -29,14 +27,12 @@ export const GridSkills = () => {
 
                 return (
                     <div key={catIndex} className="w-full flex flex-col items-center space-y-4">
-                        {/* Título de la sección centrado y con línea decorativa centrada */}
                         <div className="w-full max-w-md text-center">
-                            <h3 className="text-xl font-bold text-gray-800 border-b border-gray-200 pb-2">
+                            <h3 className="text-xl font-bold text-white border-b border-gray-200 pb-2">
                                 {category.title}
                             </h3>
                         </div>
 
-                        {/* Cuadrícula centrada horizontalmente */}
                         <section className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 justify-center w-full max-w-5xl">
                             {filteredSkills.map(skill => (
                                 <div
@@ -47,12 +43,10 @@ export const GridSkills = () => {
                                         borderColor: skill.borderColor,
                                     }}
                                 >
-                                    {/* Icono a la izquierda */}
                                     <div className="flex items-center justify-center shrink-0">
                                         <i className={`${skill.iconClass} text-3xl`} />
                                     </div>
 
-                                    {/* Textos y etiquetas compactos */}
                                     <div className="flex flex-col gap-1 min-w-0">
                                         <p className="text-sm font-bold text-gray-800 truncate">
                                             {skill.technologyName}

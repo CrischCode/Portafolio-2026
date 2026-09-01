@@ -14,7 +14,7 @@ export const GridExperince = () => {
             <div className="flex flex-col bg-white p-6 rounded-2xl border border-gray-200 gap-4 shadow-sm hover:shadow-md transition-shadow">
               <div className="flex flex-col md:flex-row justify-between md:items-center gap-2">
                 <div className="flex flex-col gap-1.5">
-                  <h3 className="text-xl font-bold text-gray-800">
+                  <h3 className="text-xl font-bold text-black">
                     {exp.position}
                   </h3>
                   <div className="flex flex-wrap items-center gap-4 text-gray-500 font-medium text-xs sm:text-sm">

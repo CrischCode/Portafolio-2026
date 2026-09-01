@@ -13,13 +13,13 @@ export const Footer = () => {
   return (
     <footer className="w-full max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 mt-12 border-t border-gray-200">
       <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
-        <p className="text-sm text-gray-600 font-medium">
+        <p className="text-sm text-white font-medium">
           © {currentYear}{" "}
-          <span className="text-gray-900 font-semibold">Cristian Chamo</span>.
+          <span className="text-white font-semibold">Cristian Chamo</span>.
           Todos los derechos reservados.
         </p>
         <div className="flex items-center gap-6">
-          <p className="text-xs text-gray-400 hidden md:block">
+          <p className="text-xs text-white hidden md:block">
             Construido con React, TypeScript y Tailwind CSS
           </p>
 
