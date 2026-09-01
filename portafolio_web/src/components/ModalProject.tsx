@@ -41,7 +41,7 @@ export const ModalProject: React.FC<Props> = (props) => {
         <div className="p-6 overflow-y-auto flex flex-col gap-4">
           <div>
             <h2 className="text-2xl font-bold text-gray-800">{project.name}</h2>
-            <p className="text-gray-600 mt-2 leading-relaxed text-sm sm:text-base">
+            <p className="text-justify text-gray-600 mt-2 leading-relaxed text-sm sm:text-base">
               {project.description}
             </p>
           </div>

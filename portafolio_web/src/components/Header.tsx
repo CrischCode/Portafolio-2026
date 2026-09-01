@@ -144,7 +144,7 @@ export const Header = ({ personalInfo }: { personalInfo: any }) => {
                         <a
                             href="/Mi_CV.pdf"
                             download="CV_Cristian_Chamo.pdf"
-                            className="bg-slate-800/80 hover:bg-slate-700 text-gray-200 border border-slate-600 rounded-xl flex gap-2 items-center justify-center px-4 py-2.5 font-semibold text-sm transition-colors shadow-md"
+                            className="bg-white hover:bg-gray-400 text-black border border-slate-600 rounded-xl flex gap-2 items-center justify-center px-4 py-2.5 font-semibold text-sm transition-colors shadow-md"
                             aria-label="Descargar Currículum"
                             title="Descargar Currículum"
                         >

@@ -15,7 +15,7 @@ export const personalInfo = {
 	location: 'Sansare, El Progreso, Guatemala',
 	occupation: 'Estudiante de Ingeniería en Sistemas y Desarrollador Full-Stack',
 	overview:
-		'Soy un estudiante de Ingeniería de Sistemas, cursando el octavo semestre y el cuarto año de mi carrera. Durante mis estudios he desarrollado una sólida base en áreas clave como programación, bases de datos, diseño web, entre otras. He trabajado en proyectos individuales y en equipo que me han permitido aplicar estos conocimientos de manera efectiva y resolver problemas complejo Me interesa seguir aprendiendo y seguir mejorando mis habilidades en desarrollo. Estoy explorando tecnologías clave y lenguajes como C#, TypeScritp, SQL, Java, etc. Y frameworks populares como .NET, Spring Boot, React, etc.',
+		'Soy un estudiante de Ingeniería de Sistemas, cursando el octavo semestre y el cuarto año de mi carrera. Durante mis estudios he desarrollado una sólida base en áreas clave como programación, bases de datos, diseño web, entre otras. He trabajado en proyectos individuales y en equipo que me han permitido aplicar estos conocimientos de manera efectiva y resolver problemas complejo Me interesa seguir aprendiendo y seguir mejorando mis habilidades en desarrollo. Estoy explorando tecnologías clave y lenguajes como C#, TypeScritp, SQL, Java, etc. Y frameworks populares como .NET, React, etc.',
 	socialLinks: [
 		{
 			id: 1,
