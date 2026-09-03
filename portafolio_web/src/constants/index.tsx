@@ -370,7 +370,7 @@ export const skills = [
         iconClass: 'devicon-azuresqldatabase-plain colored',
         technologyName: 'SQL',
         level: 'Intermedio',
-        context: 'Database',
+        context: 'Language',
         bgColor: '#E8F5E8',
         borderColor: '#A5D6A7',
     },
