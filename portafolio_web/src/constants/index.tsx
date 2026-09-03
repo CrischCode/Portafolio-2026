@@ -2,8 +2,8 @@ import {
 	FaGithub,
 	FaInstagram,
 	FaLinkedin,
-	FaRegBookmark,
-	FaRegUser,
+	FaBriefcase,
+	FaCode
 } from 'react-icons/fa';
 
 import { IoGridOutline } from 'react-icons/io5';
@@ -57,12 +57,12 @@ export const tabs = [
 	{
 		id: 2,
 		name: 'Experiencia',
-		icon: FaRegBookmark,
+		icon: FaBriefcase,
 	},
 	{
 		id: 3,
 		name: 'Habilidades',
-		icon: FaRegUser,
+		icon: FaCode,
 	},
 	{
 		id: 4,
