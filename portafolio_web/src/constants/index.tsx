@@ -16,7 +16,7 @@ export const personalInfo = {
 	location: 'Sansare, El Progreso, Guatemala',
 	occupation: 'Estudiante de Ingeniería en Sistemas y Desarrollador Full-Stack',
 	overview:
-		'Soy un estudiante de Ingeniería de Sistemas, cursando el octavo semestre y el cuarto año de mi carrera. Durante mis estudios he desarrollado una sólida base en áreas clave como programación, bases de datos, diseño web, entre otras. He trabajado en proyectos individuales y en equipo que me han permitido aplicar estos conocimientos de manera efectiva y resolver problemas complejo Me interesa seguir aprendiendo y seguir mejorando mis habilidades en desarrollo. Estoy explorando tecnologías clave y lenguajes como C#, TypeScritp, SQL, Java, etc. Y frameworks populares como .NET, React, etc.',
+		'Soy un estudiante de Ingeniería de Sistemas, cursando el octavo semestre y el cuarto año de mi carrera. Durante mis estudios he desarrollado una sólida base en áreas clave como programación, bases de datos, diseño web, entre otras. He trabajado en proyectos individuales y en equipo que me han permitido aplicar estos conocimientos de manera efectiva y resolver problemas complejo. Me interesa seguir aprendiendo y seguir mejorando mis habilidades en desarrollo. Estoy explorando tecnologías clave y lenguajes como C#, TypeScritp, SQL, Java, etc. Y frameworks populares como .NET, React, etc.',
 	socialLinks: [
 		{
 			id: 1,
@@ -242,7 +242,7 @@ export const education = [
 		id: 3,
 		period: '2026',
         degree: 'Fundamentos de Redes y Seguridad Informática',
-        institution: 'INTECAP, Guatemala y Cisco Networking Academy',
+        institution: 'INTECAP Guatemala y Cisco Networking Academy',
         description: 'Curso especializado en fundamentos de redes y seguridad informática, abarcando conceptos de protocolos, configuración de dispositivos de red y medidas de protección contra amenazas cibernéticas.',
 	}
 ];
