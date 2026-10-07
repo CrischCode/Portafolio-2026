@@ -187,14 +187,14 @@ export const experience = [
 		technologiesUsed: [
 		],
 	},
-/* 	{
+	{
 		id: 2,
 		position: 'Full-Stack Freelance',
 		timeRange: 'Junio 2026 – Actualidad',
 		companyName: 'Varios clientes startup',
 		companyLocation: 'Remoto',
 		description:
-			'Entregué 5 proyectos: e-commerce, dashboards y Landing Page',
+			'Trabaje 5 proyectos: e-commerce, dashboards y Landing Page',
 		technologiesUsed: [
 			'C#', 
 			'.NET', 
@@ -211,7 +211,7 @@ export const experience = [
 			'GitHub'
 		],
 	},
- */	/* {
+ /* {
 		id: 3,
 		position: 'Instructor React & GSAP',
 		timeRange: '2018 – 2020',
